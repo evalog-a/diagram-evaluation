@@ -1,6 +1,6 @@
 # Diagram Evaluation Dataset 
 
-This repo contains a dataset of AI-generated diagrams evaluated for hallucination,
+This repo contains a dataset of AI-generated diagrams evaluated for
 logical organization, connectivity, and layout aesthetic. Each file name contains the ID of the corresponding text source, the method it was generated with and the model. 
 
 For example, the diagram below was generated from the text ID 7 with the zero-shot generation and the o3 model.
@@ -24,7 +24,7 @@ If you use the dataset, cite it as [Logacheva, Evanfiya, et al. "In-Context Lear
 [arxiv]: https://arxiv.org/abs/2601.20476.
 ```
 @misc{logacheva2026,
-      title={In-Context Learning for Diagram Code Generation: What is the Effect on Hallucination and Quality?}, 
+      title={In-Context Learning for Diagram Code Generation: What is the Effect on Faithfulness and Quality?}, 
       author={Evanfiya Logacheva and Arto Hellas and Tsvetomila Mihaylova and Juha Sorva and Ava Heinonen and Juho Leinonen},
       year={2026},
       eprint={2601.20476},
@@ -35,7 +35,6 @@ If you use the dataset, cite it as [Logacheva, Evanfiya, et al. "In-Context Lear
 ```
 The evaluations are in
 ```text
-expert_eval/evaluation.csv
 expert_eval/evaluation_data_raters.csv
 ```
 
@@ -44,7 +43,7 @@ The diagrams are in
 generated_content/
 ```
 
-The diagrams used in automated evaluation are in 
+The diagrams used in automated evaluation for faithfulness are in 
 ```text
 aut_eval/
 ```
